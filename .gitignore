@@ -4,3 +4,6 @@ __pycache__/
 .mypy_cache/
 go/tp-lab6
 go/tp-lab6.exe
+go/*.exe
+*.exe
+app.db
