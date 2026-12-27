@@ -1,0 +1,6 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.mypy_cache/
+go/tp-lab6
+go/tp-lab6.exe
